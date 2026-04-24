@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">SweetDish</string>
+
+    <!-- Login / Signup -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="hint_email">Enter your email…</string>
+    <string name="hint_password">Enter your password…</string>
+    <string name="btn_login">Log In</string>
+    <string name="no_account">Don\'t have an account? Sign up</string>
+    <string name="create_account">Create Account</string>
+    <string name="join_today">Join SweetDish today</string>
+    <string name="hint_full_name">Your name…</string>
+    <string name="hint_confirm_password">Confirm your password…</string>
+    <string name="btn_signup">Sign Up</string>
+    <string name="have_account">Already have an account? Log in</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="error_passwords_no_match">Passwords do not match</string>
+    <string name="error_wrong_credentials">Incorrect email or password</string>
+
+    <!-- Home -->
+    <string name="what_today">What sweet treat are you craving today?</string>
+    <string name="search_hint">Search for desserts…</string>
+    <string name="btn_filter">Filter</string>
+    <string name="popular_desserts">Popular Desserts</string>
+    <string name="see_all">See All</string>
+    <string name="cat_all">All</string>
+    <string name="cat_cakes">Cakes</string>
+    <string name="cat_cookies">Cookies</string>
+    <string name="cat_ice_cream">Ice Cream</string>
+    <string name="cat_brownies">Brownies</string>
+    <string name="cat_nobake">No-Bake</string>
+    <string name="cat_cupcakes">Cupcakes</string>
+    <string name="cat_muffins">Muffins</string>
+    <string name="cat_pies">Pies</string>
+    <string name="cat_tarts">Tarts</string>
+    <string name="cat_puddings">Puddings</string>
+    <string name="cat_frozen">Frozen Desserts</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_favs">Favorites</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_surprise">Recommended for You</string>
+
+    <!-- Detail -->
+    <string name="btn_save_fav">Save to Favourites</string>
+    <string name="label_ingredients">Key Ingredients</string>
+    <string name="label_steps">Preparation Steps</string>
+    <string name="label_allergy">Contains: </string>
+
+    <!-- Favourites -->
+    <string name="my_favourites">My Favourites</string>
+    <string name="empty_favourites">No favourites yet. Start exploring!</string>
+    <string name="longpress_hint">Long press a card to remove</string>
+
+    <!-- Add Recipe -->
+    <string name="add_your_recipe">Add Your Recipe</string>
+    <string name="tap_to_pick_image">Tap to pick image</string>
+    <string name="hint_recipe_name">e.g. Lemon Tart</string>
+    <string name="hint_ingredients">One per line…</string>
+    <string name="hint_steps">Describe the steps…</string>
+    <string name="hint_time">e.g. 30 min</string>
+    <string name="hint_cost">e.g. 5 DT</string>
+    <string name="btn_save_recipe">Save Recipe</string>
+    <string name="label_category">Category</string>
+    <string name="label_allergies">Allergies</string>
+    <string name="allergy_nuts">Nuts</string>
+    <string name="allergy_dairy">Dairy</string>
+    <string name="allergy_gluten">Gluten</string>
+    <string name="allergy_eggs">Eggs</string>
+
+
+    <!-- Surprise -->
+    <string name="surprise_me">Surprise Me</string>
+    <string name="based_on_weather">Based on today\'s weather in Tunis</string>
+    <string name="btn_surprise_again">Surprise Me Again</string>
+    <string name="btn_view_recipe">View Full Recipe</string>
+
+    <!-- Splash -->
+    <string name="dessert_cookbook">DESSERT COOKBOOK</string>
+    <string name="splash_tagline">Sweetness, served\nwith a side of joy.</string>
+    <string name="splash_description">Discover, save and craft desserts tuned to your taste — and the weather outside.</string>
+    <string name="btn_explore">Explore Treats ›</string>
+    <string name="btn_skip">Skip</string>
+    <string name="tagline">Your dessert companion</string>
+    <string name="nav_me">Me</string>
+
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Your sweet escape awaits</string>
+    <string name="error_wrong_credentials">Wrong email or password. Please try again.</string>
+    <string name="btn_login">Log in</string>
+    <string name="link_no_account">Don\'t have an account? Sign up</string>
+
+
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.SweetDish" parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <!-- Colors -->
+        <item name="colorPrimary">@color/teal_medium</item>
+        <item name="colorPrimaryDark">@color/teal_dark</item>
+        <item name="colorAccent">@color/teal_medium</item>
+        <item name="android:windowBackground">@color/cream_light</item>
+
+        <!-- 🔥 GLOBAL FONT (IMPORTANT) -->
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+
+    </style>
+</resources>
